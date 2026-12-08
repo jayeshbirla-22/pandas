@@ -1,1 +1,2 @@
-SELECT * from products
+-- SHOW DATABASES;
+SHOW TABLES;
