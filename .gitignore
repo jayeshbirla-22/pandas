@@ -1,0 +1,4 @@
+
+.idea/
+*_backup.ipynb
+__pycache__/
