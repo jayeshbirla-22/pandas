@@ -8,7 +8,7 @@ def get_product_by_id(product_id):
         connection = get_connection()
 
         if connection is None:
-            return None
+             return None
 
         # Create cursor
         cursor = connection.cursor()
